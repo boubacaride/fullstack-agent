@@ -1,6 +1,6 @@
 # fullstack-agent
 
-> **Never used Claude Code?** Start at [jaredrhod.com](https://jaredrhod.com): pick your situation and it routes you to the right path.
+> **Never used Claude Code?**  pick your situation and it routes you to the right path.
 
 **Runs on:** Claude Code only; the installer itself is a Claude Code wizard. The $20 Pro plan is enough.
 
